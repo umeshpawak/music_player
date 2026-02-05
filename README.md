@@ -43,4 +43,4 @@ Mobile responsiveness improvements
 👤 Author
 Umesh Pawak
 GitHub: https://github.com/umeshpawak
-LinkedIn: https://linkedin.com/in/umesh-pawak
+LinkedIn: [https://linkedin.com/in/umesh-pawak](https://www.linkedin.com/in/umesh-pawaiya/)
